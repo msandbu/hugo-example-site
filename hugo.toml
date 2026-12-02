@@ -1,22 +1,36 @@
 baseURL = 'https://msandbu.github.io/hugo-example-site/'
 languageCode = 'en-us'
 title = 'Hugo Example Site'
+theme = 'PaperMod'
+
+[pagination]
+  pagerSize = 5
 
 [params]
-  description = 'A minimal static website built with Hugo and deployed to GitHub Pages.'
+  description = 'An example static website built with Hugo (PaperMod theme) and deployed to GitHub Pages.'
   author = 'Marius Sandbu'
+  defaultTheme = 'auto'
+  ShowReadingTime = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
 
-[[menus.main]]
-  name = 'Home'
-  pageRef = '/'
+[params.homeInfoParams]
+  Title = 'Welcome to Hugo on GitHub Pages'
+  Content = 'This example static site uses the **PaperMod** theme with Hugo and deploys automatically via GitHub Actions. Compare it with the [Jekyll Example Site](https://msandbu.github.io/jekyll-example-site/).'
+
+[[params.socialIcons]]
+  name = 'github'
+  url = 'https://github.com/msandbu/hugo-example-site'
+
+[[menu.main]]
+  identifier = 'posts'
+  name = 'Posts'
+  url = '/posts/'
   weight = 10
 
-[[menus.main]]
-  name = 'Posts'
-  pageRef = '/posts'
-  weight = 20
-
-[[menus.main]]
+[[menu.main]]
+  identifier = 'about'
   name = 'About'
-  pageRef = '/about'
-  weight = 30
+  url = '/about/'
+  weight = 20
