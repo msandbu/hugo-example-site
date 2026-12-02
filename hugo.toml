@@ -1,0 +1,22 @@
+baseURL = 'https://msandbu.github.io/hugo-example-site/'
+languageCode = 'en-us'
+title = 'Hugo Example Site'
+
+[params]
+  description = 'A minimal static website built with Hugo and deployed to GitHub Pages.'
+  author = 'Marius Sandbu'
+
+[[menus.main]]
+  name = 'Home'
+  pageRef = '/'
+  weight = 10
+
+[[menus.main]]
+  name = 'Posts'
+  pageRef = '/posts'
+  weight = 20
+
+[[menus.main]]
+  name = 'About'
+  pageRef = '/about'
+  weight = 30
